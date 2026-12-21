@@ -3,7 +3,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Accounting-App/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Accounting-App?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-Accounting-App/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-Accounting-App?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -64,81 +64,81 @@ Sorted by **Company Size (Revenue / Valuation)** descending:
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by **GitHub Stars** descending:
+Sorted by **GitHub_Stars** descending:
 
-- **[Odoo Community Accounting (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Accounting (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP and double-entry accounting suite supporting mobile receipt expense capture, multi-currency invoicing, and bank synchronization.
 
-- **[Maybe (`maybe-finance/maybe`)](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
+- **[Maybe (`maybe-finance/maybe`)](https://github.com/maybe-finance/maybe)** [![GitHub_Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
   Modern open-source personal finance and wealth management OS with mobile-friendly transaction tracking, multi-currency accounts, and self-hosted deployment.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Open-source receipt and invoice document management system with Tesseract OCR, automated tagging, and native open-source iOS/Android mobile scanner apps.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   100% open-source double-entry accounting and ERP suite with a mobile-responsive PWA for invoicing, expense claims, and GST/VAT tax compliance.
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   MIT-licensed local-first accounting and envelope budgeting system with an installable mobile Progressive Web App (PWA) and encrypted multi-device sync.
 
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted AGPL-3.0 double-entry accounting and finance manager supporting budgets, automated rules, receipt attachments, multi-currency accounts, and REST APIs.
 
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing, expense tracking, and client billing suite paired with native open-source iOS and Android Flutter apps for mobile receipt capture and payments.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, self-hosted PHP/Laravel online accounting platform offering mobile-responsive invoicing, expense tracking, receipt uploads, and multi-currency reporting.
 
-- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater (`crater-invoice/crater`)](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Open-source PHP/Laravel and Vue mobile-responsive invoicing and expense accounting application built for freelancers and small businesses.
 
-- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP/CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Self-hosted PHP open-source ERP/CRM offering mobile-friendly double-entry accounting, invoicing, expense reports, and localized tax reporting.
 
-- **[ezBookkeeping (`mayswind/ezbookkeeping`)](https://github.com/mayswind/ezbookkeeping)** [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
+- **[ezBookkeeping (`mayswind/ezbookkeeping`)](https://github.com/mayswind/ezbookkeeping)** [![GitHub_Stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
   Lightweight, self-hosted Go/Vue bookkeeping and expense app featuring a mobile-first interface, receipt image OCR, multi-currency rates, and MCP AI tools.
 
-- **[Cashew (`jameskokoska/Cashew`)](https://github.com/jameskokoska/Cashew)** [![GitHub stars](https://img.shields.io/github/stars/jameskokoska/Cashew?style=social&color=white)](https://github.com/jameskokoska/Cashew/stargazers)  
+- **[Cashew (`jameskokoska/Cashew`)](https://github.com/jameskokoska/Cashew)** [![GitHub_Stars](https://img.shields.io/github/stars/jameskokoska/Cashew?style=social&color=white)](https://github.com/jameskokoska/Cashew/stargazers)  
   Open-source Flutter expense and budget tracker for iOS and Android with multi-currency conversion, recurring transactions, and cloud backups.
 
-- **[GnuCash (`gnucash/gnucash`)](https://github.com/gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/gnucash/gnucash?style=social&color=white)](https://github.com/gnucash/gnucash/stargazers)  
+- **[GnuCash (`gnucash/gnucash`)](https://github.com/gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/gnucash/gnucash?style=social&color=white)](https://github.com/gnucash/gnucash/stargazers)  
   Veteran GPL-licensed double-entry personal and small-business accounting system with QIF/OFX/HBCI support and mobile companion ecosystems.
 
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Self-hosted open-source double-entry financial accounting and inventory platform with headless APIs, expense tracking, and mobile-friendly financial statements.
 
-- **[BeeCount (`TNT-Likely/BeeCount`)](https://github.com/TNT-Likely/BeeCount)** [![GitHub stars](https://img.shields.io/github/stars/TNT-Likely/BeeCount?style=social&color=white)](https://github.com/TNT-Likely/BeeCount/stargazers)  
+- **[BeeCount (`TNT-Likely/BeeCount`)](https://github.com/TNT-Likely/BeeCount)** [![GitHub_Stars](https://img.shields.io/github/stars/TNT-Likely/BeeCount?style=social&color=white)](https://github.com/TNT-Likely/BeeCount/stargazers)  
   Local-first open-source Flutter double-entry bookkeeping app for iOS and Android featuring AI receipt OCR scanning, WebDAV/S3 sync, and MCP server tools.
 
-- **[Beancount + Fava (`beancount/fava`)](https://github.com/beancount/fava)** [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
+- **[Beancount + Fava (`beancount/fava`)](https://github.com/beancount/fava)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
   Mobile-responsive web interface for plain-text double-entry accounting with linked receipt PDFs and Python query engines.
 
-- **[Money Manager Ex (`moneymanagerex/moneymanagerex`)](https://github.com/moneymanagerex/moneymanagerex)** [![GitHub stars](https://img.shields.io/github/stars/moneymanagerex/moneymanagerex?style=social&color=white)](https://github.com/moneymanagerex/moneymanagerex/stargazers)  
+- **[Money Manager Ex (`moneymanagerex/moneymanagerex`)](https://github.com/moneymanagerex/moneymanagerex)** [![GitHub_Stars](https://img.shields.io/github/stars/moneymanagerex/moneymanagerex?style=social&color=white)](https://github.com/moneymanagerex/moneymanagerex/stargazers)  
   Cross-platform open-source personal finance and expense manager with Android companion sync, multi-currency ledgers, and cash-flow forecasting.
 
-- **[OpenScan (`Ethereal-Developers-Inc/OpenScan`)](https://github.com/Ethereal-Developers-Inc/OpenScan)** [![GitHub stars](https://img.shields.io/github/stars/Ethereal-Developers-Inc/OpenScan?style=social&color=white)](https://github.com/Ethereal-Developers-Inc/OpenScan/stargazers)  
+- **[OpenScan (`Ethereal-Developers-Inc/OpenScan`)](https://github.com/Ethereal-Developers-Inc/OpenScan)** [![GitHub_Stars](https://img.shields.io/github/stars/Ethereal-Developers-Inc/OpenScan?style=social&color=white)](https://github.com/Ethereal-Developers-Inc/OpenScan/stargazers)  
   Privacy-first open-source Flutter mobile scanner for capturing paper receipts and invoices into clean PDFs without cloud lock-in.
 
-- **[Django Ledger (`arrobalytics/django-ledger`)](https://github.com/arrobalytics/django-ledger)** [![GitHub stars](https://img.shields.io/github/stars/arrobalytics/django-ledger?style=social&color=white)](https://github.com/arrobalytics/django-ledger/stargazers)  
+- **[Django Ledger (`arrobalytics/django-ledger`)](https://github.com/arrobalytics/django-ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/arrobalytics/django-ledger?style=social&color=white)](https://github.com/arrobalytics/django-ledger/stargazers)  
   Embeddable Python/Django multi-entity double-entry accounting and financial statement engine for custom mobile/web fintech backends.
 
-- **[Abacus (`victorbalssa/abacus`)](https://github.com/victorbalssa/abacus)** [![GitHub stars](https://img.shields.io/github/stars/victorbalssa/abacus?style=social&color=white)](https://github.com/victorbalssa/abacus/stargazers)  
+- **[Abacus (`victorbalssa/abacus`)](https://github.com/victorbalssa/abacus)** [![GitHub_Stars](https://img.shields.io/github/stars/victorbalssa/abacus?style=social&color=white)](https://github.com/victorbalssa/abacus/stargazers)  
   GPL-3.0 open-source React Native/Expo mobile client for Firefly III featuring biometric app lock, receipt attachments, and multi-account expense tracking.
 
-- **[Waterfly III (`dreautall/waterfly-iii`)](https://github.com/dreautall/waterfly-iii)** [![GitHub stars](https://img.shields.io/github/stars/dreautall/waterfly-iii?style=social&color=white)](https://github.com/dreautall/waterfly-iii/stargazers)  
+- **[Waterfly III (`dreautall/waterfly-iii`)](https://github.com/dreautall/waterfly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/dreautall/waterfly-iii?style=social&color=white)](https://github.com/dreautall/waterfly-iii/stargazers)  
   Native open-source Android client for self-hosted Firefly III supporting on-the-go double-entry transaction recording, receipt photo uploads, and offline queuing.
 
-- **[LedgerSMB (`ledgersmb/LedgerSMB`)](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB (`ledgersmb/LedgerSMB`)](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   PostgreSQL-backed open-source double-entry accounting and ERP system supporting multi-currency general ledgers, invoicing, and bank reconciliation.
 
-- **[Receipt Wrangler (`Receipt-Wrangler/receipt-wrangler`)](https://github.com/Receipt-Wrangler/receipt-wrangler)** [![GitHub stars](https://img.shields.io/github/stars/Receipt-Wrangler/receipt-wrangler?style=social&color=white)](https://github.com/Receipt-Wrangler/receipt-wrangler/stargazers)  
+- **[Receipt Wrangler (`Receipt-Wrangler/receipt-wrangler`)](https://github.com/Receipt-Wrangler/receipt-wrangler)** [![GitHub_Stars](https://img.shields.io/github/stars/Receipt-Wrangler/receipt-wrangler?style=social&color=white)](https://github.com/Receipt-Wrangler/receipt-wrangler/stargazers)  
   Self-hosted Go/React receipt management and AI OCR line-item splitting application with mobile PWA support for on-the-go expense capture.
 
-- **[GnuCash Pocket (`GnuCash-Pocket/gnucash-android`)](https://github.com/GnuCash-Pocket/gnucash-android)** [![GitHub stars](https://img.shields.io/github/stars/GnuCash-Pocket/gnucash-android?style=social&color=white)](https://github.com/GnuCash-Pocket/gnucash-android/stargazers)  
+- **[GnuCash Pocket (`GnuCash-Pocket/gnucash-android`)](https://github.com/GnuCash-Pocket/gnucash-android)** [![GitHub_Stars](https://img.shields.io/github/stars/GnuCash-Pocket/gnucash-android?style=social&color=white)](https://github.com/GnuCash-Pocket/gnucash-android/stargazers)  
   Open-source Kotlin Android companion for GnuCash enabling mobile double-entry accounting, split transactions, scheduled entries, and QIF/OFX export.
 
-- **[FrontAccounting (`FrontAccountingERP/FA`)](https://github.com/FrontAccountingERP/FA)** [![GitHub stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
+- **[FrontAccounting (`FrontAccountingERP/FA`)](https://github.com/FrontAccountingERP/FA)** [![GitHub_Stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
   Lightweight web-based multi-currency, multi-company double-entry accounting and ERP system.
 
 > 💡 **Frameworks for building custom systems**: Combine **Invoice Ninja** or **Firefly III / Bigcapital** with **Flutter / Expo (React Native)**, **Paperless-ngx / Receipt Wrangler** (for receipt OCR), and **PowerSync** (for offline mobile SQLite sync) for a complete, privacy-first mobile accounting stack.
